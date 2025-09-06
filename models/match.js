@@ -1,5 +1,5 @@
-const mongoose = require("mongoose");
-
+// const mongoose = require("mongoose");
+import mongoose from "mongoose";
 const matchSchema = new mongoose.Schema({
     teamA: String,
     teamB: String,
@@ -17,4 +17,5 @@ const matchSchema = new mongoose.Schema({
     createdAt: { type: Date, default: Date.now, }
 });
 
-module.exports = mongoose.model("Match", matchSchema);
+const matchModel = mongoose.model("Match", matchSchema);
+export default matchModel;

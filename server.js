@@ -1,9 +1,11 @@
-const express = require("express");
-const mongoose = require("mongoose");
-const cors = require("cors");
-const connectDB = require("./DB/connect");
-require("dotenv").config();
-const Match = require("./models/Match"); // <-- Add this line
+import express from "express";
+// import mongoose from "mongoose";
+import cors from "cors";
+import connectDB from "./DB/connect.js";
+dotenv.config();
+// const Match = require("./models/Match"); // <-- Add this line
+import Match from "./models/match.js";
+import dotenv from "dotenv";
 
 
 const app = express();
